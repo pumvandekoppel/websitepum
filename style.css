@@ -55,7 +55,7 @@ body#index {
 }
 
 .nl {
-  display: none;
+  display: none !important;
 }
 
 #en {
