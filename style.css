@@ -675,7 +675,7 @@ div #dot-dot-dot hr {
   }
 
   .hide-on-mobile {
-    display: none;
+    display: none !important;
   }
 
   .hide-context-button-on-desktop {
